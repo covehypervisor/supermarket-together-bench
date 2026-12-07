@@ -1,0 +1,7 @@
+{
+  "package": "supermarket-together-mod",
+  "target": "Supermarket Together Cashier Automation & Restock BepInEx Mod",
+  "version": "v2.7.0",
+  "arch": "x86_64",
+  "salt": "b024b2"
+}
